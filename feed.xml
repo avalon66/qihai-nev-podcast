@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
+  <channel>
+    <title>七海说新能源车</title>
+    <link>https://www.xiaoyuzhoufm.com/</link>
+    <language>zh-CN</language>
+    <description>Aming 和 Xiaoyu 每天对谈，一期讲清一条新能源车新闻的表层、本质结构和长期传导。先给一句话结论，再用三条支撑讲透，数字都配换算。声音为 AI 合成（Aming 男声、Xiaoyu 女声）。</description>
+    <generator>xiaoyuzhou-rss-build-show.py</generator>
+    <itunes:author>七海</itunes:author>
+    <itunes:summary>Aming 和 Xiaoyu 每天对谈，一期讲清一条新能源车新闻的表层、本质结构和长期传导。先给一句话结论，再用三条支撑讲透，数字都配换算。声音为 AI 合成（Aming 男声、Xiaoyu 女声）。</itunes:summary>
+    <itunes:type>episodic</itunes:type>
+    <itunes:explicit>no</itunes:explicit>
+    <itunes:owner>
+      <itunes:name>七海</itunes:name>
+      <itunes:email>ql654360884@gmail.com</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://avalon66.github.io/qihai-nev-podcast/cover.jpg" />
+    <itunes:category text="Technology" />
+    <item>
+      <title>第12期｜纯电回潮、插混退潮</title>
+      <description>纯电回潮、插混退潮：11月比亚迪纯电涨35.8%、插混跌28.2%，出口涨三成、国内跌约6%。
+比亚迪11月新能源销量500,170辆，同比+4.16%，创年内单月新高。两个分化：纯电322,520辆，同比+35.8%；插混170,567辆，同比-28.2%。出口172,834辆，同比+31%；国内约32.77万辆，同比约-6%。总量增长的支撑，来自纯电和出口。
+电池成本曲线下行，快充补能逐步补齐短板，插混“可油可电”的过渡价值收窄。需求转向纯电，又摊薄研发、制造成本，让规模优势继续强化。出口托底，反映企业的增长激励：国内总量趋顶、价格战挤压利润，企业向海外找第二增长极。但欧盟混动配额压制混动出口，意味着出口增量更依赖纯电。
+竞争从“谁卖得多”转向“谁的结构对”。我的可修正判断是：到2027年6月30日，纯电将重新成为中国新能源增长主力，插混占比继续回落，出口占比继续上升。验证标准：①2027年上半年乘联分会或中汽协月度数据中，纯电同比持续跑赢插混；②比亚迪、吉利插混销量占比继续回落；③比亚迪出口占新能源销量比重维持30%以上。验证日：2027年6月30日。
+主持：Aming、Xiaoyu。声音为AI合成。
+来源：盖世汽车2026-12-02《新能源11月销量“战报”：零跑破11万、比亚迪超50万》；MoneyDJ 2026-12-02《比亞迪11月新能源車銷量年增4.2%、出口增三成》。</description>
+      <pubDate>Wed, 02 Dec 2026 19:10:00 +0800</pubDate>
+      <enclosure url="https://avalon66.github.io/qihai-nev-podcast/audio/nev-12-2026-12-02-chahun-guodu-jiazhi.mp3" length="4265397" type="audio/mpeg" />
+      <guid isPermaLink="true">https://avalon66.github.io/qihai-nev-podcast/audio/nev-12-2026-12-02-chahun-guodu-jiazhi.mp3</guid>
+      <itunes:duration>08:13</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>12</itunes:episode>
+    </item>
+  </channel>
+</rss>

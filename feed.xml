@@ -15,6 +15,11 @@
       <itunes:email>ql654360884@gmail.com</itunes:email>
     </itunes:owner>
     <itunes:image href="https://avalon66.github.io/qihai-nev-podcast/cover.jpg" />
+    <image>
+      <url>https://avalon66.github.io/qihai-nev-podcast/cover.jpg</url>
+      <title>七海说新能源车</title>
+      <link>https://www.xiaoyuzhoufm.com/</link>
+    </image>
     <itunes:category text="Technology" />
     <item>
       <title>第12期｜纯电回潮、插混退潮</title>

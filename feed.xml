@@ -22,18 +22,18 @@
     </image>
     <itunes:category text="Technology" />
     <item>
-      <title>第13期｜单车亏3.4万，到底怎么算出来的</title>
-      <description>单车亏3.4万，到底怎么算出来的：小米Q3新能源汽车及AI等创新业务分部经营亏损34亿元，交付约10万辆，粗算每辆3.4万元——但这是含AI业务的分部口径，不是每辆车真实亏这么多。量上台阶、利跟不上的拐点，要等交付量、单车均价、费用率三条同时站稳。
-小米11月交付超5万台，连续两月站上台阶；Q3单车销售收入同比少约3.5万元，分部毛利率19.2%，降6.3个百分点；存储成本高位至少持续至2027年上半年。YU7 GT明年元旦起涨价，澎程增程系列上市后交付超6万台。
-可修正判断：到2027年6月30日，小米汽车将跨过“量上台阶、利跟不上”的拐点，分部经营亏损收窄，分部口径单车经营亏损从约3.4万元明显缩小。验证标准：①2027年Q1、Q2财报分部季度亏损是否低于34亿元；②月交付是否持续超5万台；③单车均价是否企稳回升。验证日：2027年6月30日。
+      <title>第14期｜折扣推出来的高点，站得住吗</title>
+      <description>折扣推出来的高点，站得住吗：英国11月纯电份额34.3%创纪录，但靠厂商平均每辆9300英镑折扣加补贴金融推出来的；全年累计只有27.2%，离33%的强制令名义目标还差一大截；另一方测算实际有效目标约24.6%，认为强制令正在起效。
+平均每辆纯电折扣9300英镑，约8.5万元人民币，相当于一辆30万的车直接便宜了快三成；厂商累计补贴150亿英镑，约1370亿人民币，摊到每个英国家庭约500多英镑、约合4800元。单月34.3%对全年累计27.2%，每卖100辆车，11月比全年平均多卖约7辆电车。
+可修正判断：到2027年6月30日，若折扣收窄且政府不加码支持，纯电份额将回落或增速明显放缓。验证标准：①可比车型优惠较11月收窄20%且政府支持未加码，2027年3—5月纯电平均份额≤31.3%或同比增速≤18%；②份额≥34.3%且增速≥30%就改判需求更强。验证日：2027年6月30日。
 主持：Aming、Xiaoyu。声音为AI合成。
-来源：新浪财经2026-11-24《小米第三季新能源汽车及AI收入239亿：同比降18% 经营亏损34亿》；IT之家2026-12-01《小米 YU7 十二月购车权益公布，YU7 GT 明年起售价上调至 40.99 万元》；证券市场周刊2026-12-03《海外产能170万辆，泰国工厂开工率20%：中国新能源汽车海外三大市场博弈》。</description>
-      <pubDate>Thu, 03 Dec 2026 19:10:00 +0800</pubDate>
-      <enclosure url="https://avalon66.github.io/qihai-nev-podcast/audio/nev-13-2026-12-03-danche-kui.mp3" length="4805853" type="audio/mpeg" />
-      <guid isPermaLink="true">https://avalon66.github.io/qihai-nev-podcast/audio/nev-13-2026-12-03-danche-kui.mp3</guid>
-      <itunes:duration>09:15</itunes:duration>
+来源：SMMT 2026-12-04《Record EV share in November as manufacturers push to hit targets》；Ember EV Sales Data Tracker（欧盟纯电12个月首次超过汽油车）。</description>
+      <pubDate>Fri, 04 Dec 2026 19:10:00 +0800</pubDate>
+      <enclosure url="https://avalon66.github.io/qihai-nev-podcast/audio/nev-14-2026-12-04-zhekou-gaodian.mp3" length="4273125" type="audio/mpeg" />
+      <guid isPermaLink="true">https://avalon66.github.io/qihai-nev-podcast/audio/nev-14-2026-12-04-zhekou-gaodian.mp3</guid>
+      <itunes:duration>08:11</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
-      <itunes:episode>13</itunes:episode>
+      <itunes:episode>14</itunes:episode>
     </item>
   </channel>
 </rss>

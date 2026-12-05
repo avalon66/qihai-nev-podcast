@@ -22,18 +22,18 @@
     </image>
     <itunes:category text="Technology" />
     <item>
-      <title>第14期｜折扣推出来的高点，站得住吗</title>
-      <description>折扣推出来的高点，站得住吗：英国11月纯电份额34.3%创纪录，但靠厂商平均每辆9300英镑折扣加补贴金融推出来的；全年累计只有27.2%，离33%的强制令名义目标还差一大截；另一方测算实际有效目标约24.6%，认为强制令正在起效。
-平均每辆纯电折扣9300英镑，约8.5万元人民币，相当于一辆30万的车直接便宜了快三成；厂商累计补贴150亿英镑，约1370亿人民币，摊到每个英国家庭约500多英镑、约合4800元。单月34.3%对全年累计27.2%，每卖100辆车，11月比全年平均多卖约7辆电车。
-可修正判断：到2027年6月30日，若折扣收窄且政府不加码支持，纯电份额将回落或增速明显放缓。验证标准：①可比车型优惠较11月收窄20%且政府支持未加码，2027年3—5月纯电平均份额≤31.3%或同比增速≤18%；②份额≥34.3%且增速≥30%就改判需求更强。验证日：2027年6月30日。
+      <title>第15期｜降价这把刀钝了</title>
+      <description>降价这把刀钝了：11 月新能源零售 118.9 万辆、同比 -10%，连续第 11 个月下滑，双 11 金融方案与置换补贴集中释放仍未转正；批发 185.1 万辆、同比 +8%，批零裂口 66.2 万辆；渗透率 70.2% 首次破 70%，但乘用车大盘整体少了 24%，是分母缩出来的。同样一招降价，第一刀能释放积压需求，越往后每多降一分钱换来的新增销量越少——边际效应递减。
+批零裂口 66.2 万辆，相当于当月零售的 56%，每卖出 100 辆零售车，就有约 56 辆已经出厂、还没交到消费者手里；渗透率 70.2%，每卖 10 辆乘用车，7 辆是新能源，但大盘整体少了近四分之一，这个七成主要是分母缩出来的；比亚迪 50.02 万辆里出口 17.28 万辆，约占三分之一，每卖 3 辆比亚迪，1 辆卖到海外。
+可修正判断：到 2027 年 6 月 30 日，降价不再是拉动新能源销量的主工具；零售累计同比能否转正，取决于单车成本结构与出口通道，而不是新一轮降价。验证标准：①1—6 月零售累计同比转正且全行业大面积降价就改判，转正却没有普遍降价则支持论点；②出口占批发比重继续上升支持海外托底，头部 Q1、Q2 单车毛利改善支持成本优势兑现；③出口同比转负且月度批零裂口缩至 30 万辆以下也改判。验证日：2027 年 6 月 30 日。
 主持：Aming、Xiaoyu。声音为AI合成。
-来源：SMMT 2026-12-04《Record EV share in November as manufacturers push to hit targets》；Ember EV Sales Data Tracker（欧盟纯电12个月首次超过汽油车）。</description>
-      <pubDate>Fri, 04 Dec 2026 19:10:00 +0800</pubDate>
-      <enclosure url="https://avalon66.github.io/qihai-nev-podcast/audio/nev-14-2026-12-04-zhekou-gaodian.mp3" length="4273125" type="audio/mpeg" />
-      <guid isPermaLink="true">https://avalon66.github.io/qihai-nev-podcast/audio/nev-14-2026-12-04-zhekou-gaodian.mp3</guid>
-      <itunes:duration>08:11</itunes:duration>
+来源：乘联分会 11 月初步数据，经 CnEVPost 2026-12-03 报道核对；特斯拉法国 11 月注册量 9211 辆、同比增约 479%，中国品牌欧洲合计份额升至 14.8%，现代蔚山新电动车工厂 12 月 3 日开工。</description>
+      <pubDate>Sat, 05 Dec 2026 19:10:00 +0800</pubDate>
+      <enclosure url="https://avalon66.github.io/qihai-nev-podcast/audio/nev-15-2026-12-05-jiangjia-bianji-dijian.mp3" length="4118181" type="audio/mpeg" />
+      <guid isPermaLink="true">https://avalon66.github.io/qihai-nev-podcast/audio/nev-15-2026-12-05-jiangjia-bianji-dijian.mp3</guid>
+      <itunes:duration>07:57</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
-      <itunes:episode>14</itunes:episode>
+      <itunes:episode>15</itunes:episode>
     </item>
   </channel>
 </rss>

@@ -22,18 +22,18 @@
     </image>
     <itunes:category text="Technology" />
     <item>
-      <title>第16期｜规模—成本飞轮是怎么转起来的</title>
-      <description>规模—成本飞轮是怎么转起来的：中国电池正在海外复制这条飞轮，靠的不是一款电池便宜，而是固定成本被越摊越薄；但飞轮不是永动机，关税墙和价格战能让它停下来。规模摊薄固定成本、磷酸铁锂的材料成本更低、关税墙决定便宜能在哪里兑现，三件事缺一不可。光伏当年走过相似的路，也留下了产能过剩、价格跌破成本的教训：份额涨不等于利润涨。
-中国供应商海外合计份额 57.1%，一年前 44.3%，海外每装 10 块电池约 6 块是中国供应商的；磷酸铁锂包均价 88 美元/度、全球平均 117 美元/度，一块 60 度电的包便宜约 1740 美元、折合人民币约 1.2 万元；韩系北美装机 -47.7%，去年北美每装 10 块韩系电池，今年只剩约 5 块，几乎腰斩。
-可修正判断：到 2027 年 6 月 30 日，中国供应商在中国以外市场的合计份额将站上 60%，磷酸铁锂海外占比继续上行，韩系份额继续被挤压。验证标准：以 SNE Research 2027 年 1—6 月数据为准；2027 年 6 月前中国供应商合计份额回落到 50% 以下，或韩系合计份额回升到 30% 以上，或北美需求恢复使韩系北美装机同比转正且份额企稳，出现任一就改判。验证日：2027 年 6 月 30 日。
+      <title>第17期｜定价权是不是真搬到了中国</title>
+      <description>合资新能源能不能支棱起来，不看车展上摆了多少车，看定价权是不是真搬到了中国——调价不用等总部批、降价亏的钱自己能扛、调了价市场真买账，三条缺一条都不算落地。能不能调、调了谁买单、调了有没有用；1980 年代丰田、本田在美国本土化的对照：产品定义和价格决策搬到市场所在地，反应变快，但今天中国新能源的节奏以月计，供应链切换更快、价格战更激烈。
+主流合资品牌新能源份额 5.9%，每卖 100 辆新能源车，合资不到 6 辆，一年前大约 3 辆出头；零售同比增长 69%，去年同期卖 100 辆，今年卖 169 辆；上汽大众 7 款车从 10 万元级铺到 36 万元级，价格带跨度 26 万元。
+可修正判断：到 2027 年 6 月 30 日，主流合资品牌新能源在国内新能源零售市场的份额将从 5.9% 上行至 8% 以上，合资不再是新能源市场的陪跑者。验证标准：以乘联分会月度数据为准，2027 年 1—6 月任一月份份额≥8%，且至少有一个月合资新能源零售同比增速高于新能源零售整体同比。改判条件：2027 年 6 月前份额跌回 5% 以下，或合资品牌推迟、取消已公布的本土化新能源车型规划，出现任一就改判。验证日：2027 年 6 月 30 日。
 主持：Aming、Xiaoyu。声音为AI合成。
-来源：SNE Research 2026 年 1—10 月海外电池装机数据，经 CnEVPost 2026-12-06 报道核对；BNEF 2026 年电池包价格调查（12 月 1 日发布）；吉利汽车集团 1—11 月海外销量（12 月 1 日公布）。</description>
-      <pubDate>Sun, 06 Dec 2026 19:10:00 +0800</pubDate>
-      <enclosure url="https://avalon66.github.io/qihai-nev-podcast/audio/nev-16-2026-12-06-guimo-chengben-feilun.mp3" length="4956885" type="audio/mpeg" />
-      <guid isPermaLink="true">https://avalon66.github.io/qihai-nev-podcast/audio/nev-16-2026-12-06-guimo-chengben-feilun.mp3</guid>
-      <itunes:duration>09:37</itunes:duration>
+来源：经济日报 2026-12-07《汽车业从增量扩张驶向价值深耕》；乘联分会 11 月初步统计（12 月 3 日发布，渗透率 70.2% 首次破 70%）；中汽协 60 天账期第三方评估（11 月 16 日启动，17 家车企前三季度账期中位数 169.2 天）。</description>
+      <pubDate>Mon, 07 Dec 2026 19:10:00 +0800</pubDate>
+      <enclosure url="https://avalon66.github.io/qihai-nev-podcast/audio/nev-17-2026-12-07-dingjiashuquan.mp3" length="4488165" type="audio/mpeg" />
+      <guid isPermaLink="true">https://avalon66.github.io/qihai-nev-podcast/audio/nev-17-2026-12-07-dingjiashuquan.mp3</guid>
+      <itunes:duration>08:35</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
-      <itunes:episode>16</itunes:episode>
+      <itunes:episode>17</itunes:episode>
     </item>
   </channel>
 </rss>
